@@ -1,4 +1,4 @@
-package com.moltentech.demo.beans;
+package com.moltentech.ex1.beans;
 
 public class Vehicle {
     private String name;

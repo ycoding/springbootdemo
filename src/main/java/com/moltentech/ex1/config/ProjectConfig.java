@@ -1,8 +1,8 @@
-package com.moltentech.demo.config;
-
-import com.moltentech.demo.beans.Vehicle;
+package com.moltentech.ex1.config;
 import org.springframework.context.annotation.Bean;
+import com.moltentech.ex1.beans.Vehicle;
 import org.springframework.context.annotation.Configuration;
+
 /*
 Spring @Configuration is part of the spring core framework.
 Spring Configuration annotation indicates that the class has @Bean definition
@@ -17,18 +17,24 @@ public class ProjectConfig {
     value to the context.
      */
     @Bean
-    Vehicle vehicle(){
+    Vehicle vehicle1(){
         var veh = new Vehicle();
-        veh.setName("Tesla");
+        veh.setName("Audi");
         return veh;
     }
-    @Bean
-    String hello(){
-        return "Hello World";
-    }
-    @Bean
-    Integer LuckyNumber(){
-        return 16;
-    }
-}
 
+    @Bean
+    Vehicle vehicle2(){
+        var veh = new Vehicle();
+        veh.setName("Honda");
+        return veh;
+    }
+
+    @Bean
+    Vehicle vehicle3(){
+        var veh = new Vehicle();
+        veh.setName("Ferrari");
+        return veh;
+    }
+
+}
